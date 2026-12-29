@@ -1,0 +1,12 @@
+anthropic
+langgraph
+langchain-anthropic
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pydantic-settings
+httpx
+python-multipart
+pytest
+pytest-asyncio

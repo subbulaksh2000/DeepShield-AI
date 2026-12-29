@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Environment variables and API credentials
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+
+# Sensitive data and digital evidence
+data/raw/
+data/processed/
+evidence/
+uploads/
+logs/
+
+# macOS system files
+.DS_Store
